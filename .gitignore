@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Service account credentials
+*.json
+!package*.json
+
+# Bank export files (contain sensitive data)
+bank_export.csv
+*_export.csv
+*.xlsx
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
