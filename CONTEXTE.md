@@ -105,6 +105,32 @@ const PUNCHLINES_KEYWORDS = [
 5. **Replacement**: Toujours effacer A4:M50 puis réinsérer tout
 
 ## 🎯 Prochaines Améliorations Possibles
+
+### 🚀 PRIORITÉ 1 - Gestion des Revenus et Répartition
+- [ ] **Collecter les revenus mensuels** depuis l'export bancaire
+- [ ] **Calcul automatique des bénéfices** (Revenus - Dépenses)
+- [ ] **Répartition Harry/Kim** :
+  - Kim : 20% des bénéfices (associée marketing)
+  - Harry : 80% des bénéfices
+- [ ] **Gestion des dépenses avancées par Harry**
+  - Déduction des dépenses du montant de Harry
+  - Calcul net pour chaque associé
+- [ ] **Tableau de répartition automatique** dans Google Sheets
+  - Colonnes revenus mensuels
+  - Calcul bénéfices nets
+  - Répartition 80/20 automatique
+  - Prise en compte des avances de frais
+
+### 💡 Logique de Calcul à Implémenter
+```
+Revenus du mois = [extraction depuis export bancaire]
+Dépenses du mois = [système actuel]
+Bénéfice brut = Revenus - Dépenses
+Part Kim (20%) = Bénéfice brut × 0.20
+Part Harry (80%) = Bénéfice brut × 0.80 - Dépenses avancées par Harry
+```
+
+### 🔧 Autres Améliorations
 - [ ] Support d'autres banques
 - [ ] Interface web simple
 - [ ] Notifications email des synchronisations
